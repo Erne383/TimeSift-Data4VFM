@@ -15,6 +15,10 @@ Selecting video instruction data by how much the video helps favors examples tha
 - **+6.1 to +9.5 points** on TempCompass event order over the GDO-VDS selector, across Qwen3-VL-4B, Qwen3-VL-8B and Gemma 3 4B
 - At Qwen3-VL-4B, **14% of a 30k pool** beats training on the full pool on Vinoground text (+5.0) and TempCompass yes/no (+2.0)
 
+## Contacts
+-eren.zeytun383@gmail.com
+-guntop.29@robcol.k12.tr
+
 ## Code
 
 Code coming soon.
