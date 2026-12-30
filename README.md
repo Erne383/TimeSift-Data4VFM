@@ -17,6 +17,7 @@ Selecting video instruction data by how much the video helps favors examples tha
 
 ## Contacts
 -eren.zeytun383@gmail.com
+
 -guntop.29@robcol.k12.tr
 
 ## Code
